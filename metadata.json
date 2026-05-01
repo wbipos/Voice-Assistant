@@ -1,0 +1,8 @@
+{
+  "name": "Voice Assistant",
+  "description": "Secure communication platform with AI Voice Assistant, Voice Filters, and Real-time Translation.",
+  "Overwrite": true,
+  "TargetFile": "/metadata.json",
+  "toolAction": "Updating metadata.json",
+  "toolSummary": "Metadata overwrite"
+}
